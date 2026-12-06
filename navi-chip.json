@@ -1,0 +1,10 @@
+{
+  "format": "navi-chip/1",
+  "name": "NUR Gate Chip",
+  "description": "Gate fixture for navi-nur 1.0.0 — a two-file chip proving install, digest verification, update, and removal. Temporary; deleted after the gate.",
+  "version": "1.0.0",
+  "entry": "root.py",
+  "files": ["root.py", "gatehelper.py"],
+  "output": "",
+  "generatedBy": "navi-nur gate fixture"
+}
